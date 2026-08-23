@@ -1,0 +1,15 @@
+<div class="container">
+  <nav class="site-nav" aria-label="Navegación principal">
+    <a class="brand" routerLink="/">Flores Chat <span>Floristería de autor</span></a>
+    <div class="nav-links">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Colección</a>
+      <a routerLink="/chat" routerLinkActive="active">Asistente <span aria-hidden="true">↗</span></a>
+    </div>
+  </nav>
+
+  <router-outlet></router-outlet>
+
+  <footer class="footer">
+    <p>&copy; 2026 Flores Chat · Floristería boutique</p>
+  </footer>
+</div>

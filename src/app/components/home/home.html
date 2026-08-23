@@ -1,0 +1,47 @@
+<main class="home-page">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow">Flores Chat / Floristería de autor</p>
+      <h1 id="hero-title">Flores que hacen espacio para lo importante.</h1>
+      <p class="hero-text">Diseñamos arreglos florales para bodas, cenas y celebraciones que merecen una atmósfera propia.</p>
+      <a class="primary-link" href="#coleccion">Explorar arreglos <span aria-hidden="true">↘</span></a>
+    </div>
+    <div class="hero-image" role="img" aria-label="Ramo floral elegante en tonos claros"></div>
+  </section>
+
+  <section class="intro" aria-labelledby="intro-title">
+    <p class="section-label">Una mirada, un arreglo</p>
+    <h2 id="intro-title">Trabajamos con flores de temporada y una paleta que deja respirar cada detalle.</h2>
+    <p class="intro-note">Desde el primer boceto hasta el montaje, cuidamos proporción, aroma y ritmo para que las flores pertenezcan al momento.</p>
+  </section>
+
+  <section class="collection" id="coleccion" aria-labelledby="collection-title">
+    <div class="section-heading">
+      <div>
+        <p class="section-label">Colección de ocasiones</p>
+        <h2 id="collection-title">Arreglos con carácter</h2>
+      </div>
+      <span class="collection-index">01 — 03</span>
+    </div>
+    <div class="arrangements-grid">
+      @for (arrangement of arrangements; track arrangement.name) {
+        <article class="arrangement-card">
+          <div class="arrangement-image" [style.background-image]="'url(' + arrangement.image + ')'" role="img" [attr.aria-label]="arrangement.name"></div>
+          <div class="arrangement-details">
+            <p class="card-occasion">{{ arrangement.occasion }}</p>
+            <h3>{{ arrangement.name }}</h3>
+            <p>{{ arrangement.description }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+
+  <section class="contact-band" aria-labelledby="contact-title">
+    <div>
+      <p class="section-label">Hablemos de tu fecha</p>
+      <h2 id="contact-title">Cuéntanos la ocasión y pensamos algo a tu medida.</h2>
+    </div>
+    <a class="outline-link" routerLink="/chat">Consultar con el asistente <span aria-hidden="true">→</span></a>
+  </section>
+</main>

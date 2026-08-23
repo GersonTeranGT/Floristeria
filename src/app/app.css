@@ -1,0 +1,95 @@
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.site-nav {
+  align-items: center;
+  border-bottom: 1px solid #d8cfc2;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 0;
+}
+
+.brand {
+  color: #3f3731;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.brand span {
+  color: #9a7664;
+  display: block;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  font-size: 0.57rem;
+  letter-spacing: 0.14em;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-links a {
+  color: #766b62;
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #9a7664;
+}
+
+.main-content {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.footer {
+  border-top: 1px solid #d8cfc2;
+  color: #887c71;
+  font-size: 0.82rem;
+  margin-top: 38px;
+  padding: 18px 0 28px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .site-nav {
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+}
+
+/* Kept for the legacy embedded layout used by the chat styles. */
+.header-content {
+  max-width: 540px;
+}
+
+.header p {
+  color: #766b62;
+  font-size: 1.05rem;
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: #9a7664 !important;
+  font-size: 0.75rem !important;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
